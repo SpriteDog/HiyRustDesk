@@ -1,6 +1,7 @@
 use iced::widget::{button, container, text};
 use iced::{Fill, Font, Theme, Element};
 use iced::window::{self, icon};
+use image::GenericImageView;
 use std::fs;
 
 struct State {
