@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run (Debug1)",
+      "type": "lldb",
+      "request": "launch",
+      "cargo": {
+        "args": ["run", "--bin", "hidesk_iced_demo"],
+        "filter": { "name": "hidesk_iced_demo", "kind": "bin" }
+      },
+      "cwd": "${workspaceFolder}",
+      "env": { "RUST_BACKTRACE": "1" }
+    },
+    {
+      "name": "Run (Release)",
+      "type": "lldb",
+      "request": "launch",
+      "cargo": {
+        "args": ["run", "--release", "--bin", "hidesk_iced_demo"],
+        "filter": { "name": "hidesk_iced_demo", "kind": "bin" }
+      },
+      "cwd": "${workspaceFolder}",
+      "env": { "RUST_BACKTRACE": "1" }
+    },
+    {
+      "name": "Debug Tests",
+      "type": "lldb",
+      "request": "launch",
+      "cargo": {
+        "args": ["test", "--no-run"]
+      },
+      "cwd": "${workspaceFolder}",
+      "env": { "RUST_BACKTRACE": "1" }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Dev: Auto Run (cargo watch)",
+      "type": "shell",
+      "command": "bash",
+      "args": ["scripts/dev.sh"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Dev: Auto Run Release (cargo watch)",
+      "type": "shell",
+      "command": "bash",
+      "args": ["scripts/dev-release.sh"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Setup: Install cargo-watch",
+      "type": "shell",
+      "command": "cargo",
+      "args": ["install", "cargo-watch"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

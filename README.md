@@ -41,6 +41,11 @@
   - 使用 `text`、`Font::MONOSPACE`、`line_height(1.5)`、主题色 `Theme.palette().primary`
   - 居中：`container(...).center_x(Fill).center_y(Fill)`
 
+## 更换窗口图标
+- 方式一（推荐）：在项目根目录创建 `assets/icon.png`（建议 64×64 或 128×128），保存后自动生效
+  - 位置：`assets/icon.png`
+  - 加载逻辑：`src/main.rs:33-40` 优先加载文件，否则使用内置占位图标
+- 如使用 `cargo watch`，保存 `icon.png` 后会自动重启应用
+
 ## 可能问题
 - 如遇到 `edition2024` 相关报错，请先执行 `rustup update` 升级到最新稳定版，再运行 `cargo run`。
-
